@@ -6,6 +6,7 @@ function changeStyle() {
     const textArea = document.getElementById("textInput");
     const fancy = document.getElementById("fancyShmancy").checked;
 
+    alert("Style changed!!!");
     textArea.style.fontWeight = fancy ? "bold" : "normal";
     textArea.style.color = fancy ? "blue" : "";
     textArea.style.textDecoration = fancy ? "underline" : "none";
